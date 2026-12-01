@@ -1,6 +1,5 @@
 import CTAAnchor from "@/components/CTAAnchor";
 import Footer from "@/components/Footer";
-import NavBar from "@/components/NavBar";
 import "./globals.css";
 
 export default function RootLayout({
@@ -53,7 +52,6 @@ export default function RootLayout({
         >
           Skip to main content
         </CTAAnchor>
-        <NavBar />
         {children}
         <Footer />
       </body>

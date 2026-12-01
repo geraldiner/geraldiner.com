@@ -1,6 +1,7 @@
 "use client";
 
 import BackToTop from "@/components/BackToTop";
+import NavBar from "@/components/NavBar";
 import client from "@/tina/__generated__/client";
 import { useEffect, useState } from "react";
 import HomePage from "../components/HomePage";
@@ -19,19 +20,22 @@ export default function Home() {
   }, []);
 
   return (
-    <main id="main-content">
+    <>
       {graphQLResponse ? (
         <>
-          <div className="w-full md:max-w-2xl mx-auto px-8">
-            <HomePage data={graphQLResponse} />
-          </div>
-          <BackToTop />
+          <NavBar />
+          <main id="main-content">
+            <div className="w-full md:max-w-2xl mx-auto px-8">
+              <HomePage data={graphQLResponse} />
+            </div>
+            <BackToTop />
+          </main>
         </>
       ) : (
         <div className="w-full min-h-screen flex justify-center items-center">
           Loading...
         </div>
       )}
-    </main>
+    </>
   );
 }

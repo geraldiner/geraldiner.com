@@ -24,6 +24,10 @@ body {
   @apply text-off-black bg-white dark:text-white dark:bg-off-black;
 }
 
+h1 {
+  @apply text-5xl font-bold tracking-wide mt-4 mb-6;
+}
+
 main header {
   @apply pt-24 grid grid-cols-1 gap-5;
 }
