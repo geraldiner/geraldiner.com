@@ -30,6 +30,17 @@ export default function Post(props: ClientPageProps) {
             <header>
               <a href="/posts">Back to all posts</a>
               <h1>{data.post.title}</h1>
+              {data.post.date && (
+                <span className="text-lg inline-block mb-10">
+                  <time>
+                    {new Date(data.post.date).toLocaleDateString("en-us", {
+                      year: "numeric",
+                      month: "long",
+                      day: "numeric",
+                    })}
+                  </time>
+                </span>
+              )}
             </header>
             <TinaMarkdown content={data.post.body} />
           </article>

@@ -40,6 +40,11 @@ export default defineConfig({
             required: true,
           },
           {
+            type: "datetime",
+            name: "date",
+            label: "Date",
+          },
+          {
             type: "rich-text",
             name: "body",
             label: "Body",
