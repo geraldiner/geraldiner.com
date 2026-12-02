@@ -1,5 +1,5 @@
 ---
-title: An incomplete introduction
+title: An Incomplete Iintroduction
 ---
 
 Hello! My name is Geraldine, and I’m currently a software engineer based in Raleigh, NC in the United States.
@@ -24,13 +24,7 @@ In the last four years, I’ve seen my team shrink, and grow, and shrink again, 
 
 In the original Hashnode post, I mention that my interests most align at the intersection of design and education.
 
-> Main Career Interests
-
-> 🎨 **Experience Design** - Since the pandemic, I've been paying more attention to digital experiences and spaces, particularly social spaces and the nuances between building a community versus an audience.
-
-> 🍎 **Education** - I have a soft spot for high schoolers, especially first-generation students like myself, and even more especially those who've never been exposed to programming before or are struggling through their first course.
-
-> 👨‍👩‍👧‍👦 **People** - In general, I love people. As introverted as I am, I like to hear their stories and learn from them, take on a new perspective, and make connections.
+> Main Career Interests🎨 **Experience Design** - Since the pandemic, I've been paying more attention to digital experiences and spaces, particularly social spaces and the nuances between building a community versus an audience.🍎 **Education** - I have a soft spot for high schoolers, especially first-generation students like myself, and even more especially those who've never been exposed to programming before or are struggling through their first course.👨‍👩‍👧‍👦 **People** - In general, I love people. As introverted as I am, I like to hear their stories and learn from them, take on a new perspective, and make connections.
 
 As I said, most of this still holds.
 
