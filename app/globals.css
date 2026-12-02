@@ -57,9 +57,17 @@ nav a:hover {
 }
 
 p {
-  @apply mb-4;
+  @apply my-4;
 }
 
 ul {
-  @apply ml-8 list-disc;
+  @apply ml-8 my-2 list-disc;
+}
+
+li {
+  @apply my-3;
+}
+
+blockquote {
+  @apply px-6 py-4 border-l-4 my-4;
 }
