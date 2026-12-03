@@ -79,7 +79,7 @@ blocks:
     _template: moreAboutBlock
   - photos:
       - photo: /queen_of_hearts.jpg
-        altText: My Halloween costume as the Queen of Hards card
+        altText: My Halloween costume as the Queen of Hearts card
       - photo: /home.jpg
         altText: Aerial view of the island of Oahu in Hawaii <3
       - photo: /kuoloa_ranch.jpg
