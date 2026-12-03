@@ -1,5 +1,6 @@
 ---
 title: An Incomplete Introduction
+createdAt: 2026-12-01T21:10:52.586Z
 ---
 
 Hello! My name is Geraldine, and I’m currently a software engineer based in Raleigh, NC in the United States.
@@ -36,10 +37,10 @@ As I've mentioned, most of this still holds.
 
 When I look at this again, questions emerge:
 
-* What features lend themselves better to fostering a sense of community in a digital space? Why?
-* Should AI have a role in education and learning? If so, what does it look like?
-  * This is particularly interesting to me because I read a headline that said some schools were returning to no-technology teaching given the AI results and AI-powered search.
-* Whose stories are not being told? Why not?
+- What features lend themselves better to fostering a sense of community in a digital space? Why?
+- Should AI have a role in education and learning? If so, what does it look like?
+  - This is particularly interesting to me because I read a headline that said some schools were returning to no-technology teaching given the AI results and AI-powered search.
+- Whose stories are not being told? Why not?
 
 I don’t expect my job to be where I find my sense of purpose, but I’m starting to feel like there should be some personal connection beyond wanting to take pride in the code I write. I want to care about the problems I’m solving.
 
@@ -51,7 +52,7 @@ Lastly, let’s end on a fun note again.
 
 When not coding, you can find me…
 
-* **Playing video games.** I’ve delved into [Fields of Mistria](https://store.steampowered.com/app/2142790/Fields_of_Mistria/) (great for Stardew Valley lovers!), [Strange Horticulture](https://store.steampowered.com/app/1574580/Strange_Horticulture/) and [Strange Antiquities](https://store.steampowered.com/app/2885870/Strange_Antiquities/) (great puzzle game!), and [Palworld](https://store.steampowered.com/app/1623730/Palworld/) (great RPG that’s even better with friends, plus cute pals!). I bought [Baldur’s Gate 3](https://store.steampowered.com/app/1086940/Baldurs_Gate_3/) while it was on sale. Not my typical game, but I’ve heard great things, so I’m excited!
-* **Crocheting!** [I crocheted my own wedding dress](https://www.instagram.com/p/DOWBfp3jqaw/?img_index=1). 😊 I’m in a bit of a hiatus right now, but I’m looking forward to picking it up again. I have [The Woobles Lord of the Rings Shire Collector’s Box](https://thewoobles.com/products/the-lord-of-the-rings-shire-collector-s-box) waiting for me. 🤩
-* **Reading!** I’ve always loved reading, but stopped around the time I started college. I picked it up last year, and have been reading all the books I always wanted to when I was younger, starting with the [Percy Jackson](https://www.amazon.com/Percy-Jackson-Olympians-Lightning-Thief/dp/1368051472?th=1) series (which I didn’t realize was such a long series, especially when waiting for copies in Libby). Currently, I’m reading through [Dungeon Crawler Carl](https://www.amazon.com/Dungeon-Crawler-Carl-Gamelit-Adventure-ebook/dp/B08BKGYQXW?th=1), and I love it so far. Other notable reads have been Mia P. Manansala’s [Tita Rosie’s Kitchen Mysteries](https://www.amazon.com/Arsenic-Adobo-Rosies-Kitchen-Mystery-ebook/dp/B08FHB46J1), [My Year of Rest and Relaxation](https://www.amazon.com/Year-Rest-Relaxation-Ottessa-Moshfegh-ebook/dp/B076NTR2WX), and [Welcome to the Hyunam-dong Bookshop](https://www.amazon.com/Welcome-Hyunam-dong-Bookshop-heart-warming-sensation-ebook/dp/B0CM8YVL18?th=1).
-* **Watching more movies and shows.** I’ve been enjoying [Rings of Power](https://www.imdb.com/title/tt7631058/). It’s frustrating to have such short seasons. I also really enjoyed [Rental Family](https://www.imdb.com/title/tt14142060/) with Brendan Fraser. I’ve been having a rough season of life, so I’ve also watched [Interstellar](https://www.imdb.com/title/tt0816692/), [The Martian](https://www.imdb.com/title/tt3659388/), and [Project Hail Mary](https://www.imdb.com/title/tt12042730/) on repeat on many weekends.
+- **Playing video games.** I’ve delved into [Fields of Mistria](https://store.steampowered.com/app/2142790/Fields_of_Mistria/) (great for Stardew Valley lovers!), [Strange Horticulture](https://store.steampowered.com/app/1574580/Strange_Horticulture/) and [Strange Antiquities](https://store.steampowered.com/app/2885870/Strange_Antiquities/) (great puzzle game!), and [Palworld](https://store.steampowered.com/app/1623730/Palworld/) (great RPG that’s even better with friends, plus cute pals!). I bought [Baldur’s Gate 3](https://store.steampowered.com/app/1086940/Baldurs_Gate_3/) while it was on sale. Not my typical game, but I’ve heard great things, so I’m excited!
+- **Crocheting!** [I crocheted my own wedding dress](https://www.instagram.com/p/DOWBfp3jqaw/?img_index=1). 😊 I’m in a bit of a hiatus right now, but I’m looking forward to picking it up again. I have [The Woobles Lord of the Rings Shire Collector’s Box](https://thewoobles.com/products/the-lord-of-the-rings-shire-collector-s-box) waiting for me. 🤩
+- **Reading!** I’ve always loved reading, but stopped around the time I started college. I picked it up last year, and have been reading all the books I always wanted to when I was younger, starting with the [Percy Jackson](https://www.amazon.com/Percy-Jackson-Olympians-Lightning-Thief/dp/1368051472?th=1) series (which I didn’t realize was such a long series, especially when waiting for copies in Libby). Currently, I’m reading through [Dungeon Crawler Carl](https://www.amazon.com/Dungeon-Crawler-Carl-Gamelit-Adventure-ebook/dp/B08BKGYQXW?th=1), and I love it so far. Other notable reads have been Mia P. Manansala’s [Tita Rosie’s Kitchen Mysteries](https://www.amazon.com/Arsenic-Adobo-Rosies-Kitchen-Mystery-ebook/dp/B08FHB46J1), [My Year of Rest and Relaxation](https://www.amazon.com/Year-Rest-Relaxation-Ottessa-Moshfegh-ebook/dp/B076NTR2WX), and [Welcome to the Hyunam-dong Bookshop](https://www.amazon.com/Welcome-Hyunam-dong-Bookshop-heart-warming-sensation-ebook/dp/B0CM8YVL18?th=1).
+- **Watching more movies and shows.** I’ve been enjoying [Rings of Power](https://www.imdb.com/title/tt7631058/). It’s frustrating to have such short seasons. I also really enjoyed [Rental Family](https://www.imdb.com/title/tt14142060/) with Brendan Fraser. I’ve been having a rough season of life, so I’ve also watched [Interstellar](https://www.imdb.com/title/tt0816692/), [The Martian](https://www.imdb.com/title/tt3659388/), and [Project Hail Mary](https://www.imdb.com/title/tt12042730/) on repeat on many weekends.

@@ -1,6 +1,7 @@
 import { defineConfig } from "tinacms";
 import { GlobalConfigCollection } from "./collections/global-config";
 import { PageCollection } from "./collections/page";
+import { PostCollection } from "./collections/post";
 
 // Your hosting provider likely exposes this as an environment variable
 const branch = process.env.HEAD || "main";
@@ -25,37 +26,6 @@ export default defineConfig({
   },
   // See docs on content modeling for more info on how to setup new content models: https://tina.io/docs/r/content-modelling-collections/
   schema: {
-    collections: [
-      PageCollection,
-      {
-        name: "post",
-        label: "Posts",
-        path: "content/posts",
-        fields: [
-          {
-            type: "string",
-            name: "title",
-            label: "Title",
-            isTitle: true,
-            required: true,
-          },
-          {
-            type: "datetime",
-            name: "date",
-            label: "Date",
-          },
-          {
-            type: "rich-text",
-            name: "body",
-            label: "Body",
-            isBody: true,
-          },
-        ],
-        ui: {
-          router: ({ document }) => `/blog/${document._sys.filename}`,
-        },
-      },
-      GlobalConfigCollection,
-    ],
+    collections: [PageCollection, PostCollection, GlobalConfigCollection],
   },
 });

@@ -1,6 +1,6 @@
 ---
 title: An Incomplete List of Learnings
-date: 2026-12-02T21:10:52.586Z
+createdAt: 2026-12-03T21:10:52.586Z
 ---
 
 Today is day 2 of Blogvent, where I post daily in December!
@@ -19,7 +19,7 @@ Usually I work solo on development projects, so I’m the only one reviewing my 
 
 So it was a new experience looking at someone else’s code. At first, it didn’t make a lot of sense, and I was self-conscious that I didn’t have a lot to contribute. I learned that it was actually normal to ask questions. So I asked as many as I could to speed up my familiarity with the codebase.
 
-Having *my* code reviewed by others was even more nerve-wracking, even though I was confident in what I’d put together. I’ve accepted it as part of the process now, but I still get pangs of nervousness when I’m putting up a bigger-than-usual PR.
+Having _my_ code reviewed by others was even more nerve-wracking, even though I was confident in what I’d put together. I’ve accepted it as part of the process now, but I still get pangs of nervousness when I’m putting up a bigger-than-usual PR.
 
 ## Python programming language
 
@@ -31,7 +31,7 @@ Now, I write Python for the backend. I’ll admit I’m still not the best at it
 
 ## Product Development lifecycle
 
-I took a Project Management course in university, so I had some idea of the whole thing. I’ve also read about it some, and had my own version of it for my smaller solo projects. But this is the first time that I’ve been *in* it, with other stakeholders and seeing it come from the leadership level to the development team.
+I took a Project Management course in university, so I had some idea of the whole thing. I’ve also read about it some, and had my own version of it for my smaller solo projects. But this is the first time that I’ve been _in_ it, with other stakeholders and seeing it come from the leadership level to the development team.
 
 ## Project scoping and timeline estimation
 
