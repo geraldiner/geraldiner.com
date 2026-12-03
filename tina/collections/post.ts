@@ -15,7 +15,7 @@ export const PostCollection: Collection = {
     {
       type: "datetime",
       name: "createdAt",
-      label: "Created at",
+      label: "Created At",
     },
     {
       type: "rich-text",
