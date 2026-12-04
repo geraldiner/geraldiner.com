@@ -7,7 +7,7 @@ Today is day 3 of Blogvent, where I post daily in December!
 
 Yesterday’s post was a little late because it ended up longer than anticipated. So I’m going to keep it light today to try to stay on track.
 
-And I’m shamelessly stealing a question from one of [Cassidy William’s posts](https://cassidoo.co/post/lasagna-root-beer-float/):
+And I’m shamelessly stealing a question from [one of Cassidy Williams' posts](https://cassidoo.co/post/lasagna-root-beer-float/):
 
 > If Jesus’s body and blood were bread and wine, what are yours?
 
